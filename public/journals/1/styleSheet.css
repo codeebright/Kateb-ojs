@@ -1,0 +1,240 @@
+
+/* 
+============================
+   OJS 3.5 Bootstrap 3 - Journal Theme Custom Styles
+   ============================ */
+
+@font-face {
+    font-family: 'Vazir';
+    src: url('../../../../plugins/themes/bootstrap3/fonts/vazir/Vazirmatn-Bold.woff2') format('woff2'),
+         url('../../../../plugins/themes/bootstrap3/fonts/vazir/Vazirmatn-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Vazir';
+    src: url('../../../../plugins/themes/bootstrap3/fonts/vazir/Vazirmatn-Regular.woff2') format('woff2'),
+         url('../../../../plugins/themes/bootstrap3/fonts/vazir/Vazirmatn-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+
+/* اعمال فونت روی سایت */
+body, h1, h2, h3, h4, h5, h6, .navbar, .pkp_site_name, .pkp_site_nav_menu {
+    font-family: 'Vazir', Tahoma, sans-serif !important;
+}
+
+
+body {
+    font-family: 'Vazir', Tahoma, sans-serif !important;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* --- Header alignment --- */
+.pkp_site_name {
+    padding-left: 55px; /* فاصله لوگو از سمت چپ */
+}
+
+.pkp_site_name_wrapper {
+    display: flex;
+    align-items: center;
+}
+
+/* --- Search box alignment --- */
+.pkp_search {
+    margin-top: 0px !important;
+    display: flex;
+    align-items: center;
+}
+
+
+
+
+/* جابجایی سرچ به یک راستا با منو */
+.pkp_head_wrapper .pkp_search {
+    padding-top: 5px;
+}
+
+/* وقتی زبان فارسی (RTL) هست */
+html[dir="rtl"] .pull-md-right {
+    float: left !important;
+}
+
+
+/* --- Navigation Menu --- */
+
+.container-fluid {
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-right: auto;
+    margin-left: auto;
+   
+}
+#nav-menu {
+    background-color: #a9c438 !important;
+    color: white;           /* متن سفید */
+}
+.navbar {
+    border: none;
+    border-radius: 0;
+    max-width: 1140px; /* عرض محتوای بدنه */
+    margin: 0 auto;    /* وسط‌چین شدن */
+    width: 100%;
+  
+}
+@media (min-width: 768px) {
+    .navbar>.container .navbar-brand, .navbar>.container-fluid .navbar-brand {
+        margin-right: -15px;
+        margin-left: auto;
+    }
+}
+
+.navbar-nav > li > a {
+    color: #fff !important;
+    
+}
+
+.navbar-nav > li > a:hover {
+    background-color: #0066cc;
+    color: #fff !important;
+}
+
+/* --- Sidebar --- */
+.pkp_sidebar {
+    background-color: #f5f5f5;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.pkp_sidebar .block_title {
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.pkp_sidebar .block_content {
+    font-size: 14px;
+}
+/* this the side bar sytel */
+.pkp_block .title {
+    display: block;
+    margin-top: 0;
+    background-color: #7b8e27 !important;
+    color: white;
+    font-family: 'Tahoma', Arial, sans-serif !important;
+    font-size: 20px;
+}
+
+
+
+/* --- Article Titles --- */
+.pkp_structure_main h1,
+.pkp_structure_main h2,
+.pkp_structure_main h3 {
+    font-family: 'Tahoma', sans-serif;
+    font-weight: bold;
+}
+
+/* --- Buttons --- */
+.btn-primary {
+    background-color: #004080 !important;
+    border-color: #003366 !important;
+}
+
+.btn-primary:hover {
+    background-color: #0066cc !important;
+}
+
+/* --- Footer --- */
+.pkp_footer {
+    background-color: #004080;
+    color: #fff;
+    padding: 20px 0;
+}
+
+.pkp_footer a {
+    color: #ffcc00;
+}
+
+.pkp_footer a:hover {
+    color: #fff;
+}
+
+/* --- Responsive Fixes --- */
+@media (max-width: 768px) {
+    .pkp_site_name {
+        padding-left: 10px;
+    }
+    .navbar-nav > li > a {
+        padding: 8px 10px;
+    }
+}
+
+/* --- Custom Homepage Banner (optional) --- */
+.pkp_structure_head {
+    background-color: #e0f0ff; /* رنگ پس‌زمینه بالای سایت */
+
+}
+
+
+/* --- this is the new sytel  --- */
+/* هماهنگ کردن لوگو و نام سایت با متن بدنه */
+.pkp_site_name_wrapper {
+    padding-left: 15px !important; /* فاصله از سمت چپ */
+    display: flex;
+    align-items: center;
+}
+
+/* تنظیم اندازه و مکان لوگو */
+.pkp_site_name_wrapper img {
+    max-height: 80px;
+    margin-right: 10px;
+}
+
+/* جعبه جستجو هم‌راستا با بدنه */
+.pkp_navigation_user_wrapper {
+    padding-right: 15px !important; /* فاصله از سمت راست */
+    display: flex;
+    align-items: center;
+}
+
+/* تنظیم عرض جعبه جستجو */
+.pkp_search {
+    margin: 0;
+    display: flex;
+    align-items: center;
+}
+
+/* اطمینان از هم‌سطح بودن کل هدر */
+.pkp_head_wrapper,
+.pkp_site_name_nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* جلوگیری از فاصله اضافه در بالای هدر */
+.pkp_head_wrapper {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+
+@media (min-width: 992px) {
+    /* فارسی → سرچ‌باکس بیاد سمت چپ صفحه */
+    html[lang="fa"] .pull-md-right,
+    html[lang="fa"] .navbar-left {
+        float: left !important;
+    }
+
+    /* انگلیسی → سرچ‌باکس بره سمت راست صفحه */
+    html[lang="en"] .pull-md-right,
+    html[lang="en"] .navbar-left {
+        float: right !important;
+    }
+}
+

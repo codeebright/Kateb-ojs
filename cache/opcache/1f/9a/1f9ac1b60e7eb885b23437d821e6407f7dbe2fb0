@@ -1,0 +1,4 @@
+1786880075a:3:{s:6:"domain";N;s:12:"plural-forms";s:25:"nplurals=2; plural=n > 1;";s:8:"messages";a:1:{s:0:"";a:4:{s:40:"emails.manualPaymentNotification.subject";s:43:"اطلاع رسانی پرداخت دستی";s:37:"emails.manualPaymentNotification.body";s:364:"فرآیند پرداخت هزینه کاربر {senderName} (با نام کاربری {$senderUsername}) برای مجله {$contextName} به طور دستی انجام در حال انجام است:
+مورد پرداختی: {$paymentName}
+هزینه: {$paymentAmount} ({$paymentCurrencyCode})
+این ایمیل به طور خودکار تولید شده است.";s:44:"emails.manualPaymentNotification.description";s:153:"این قالب ایمیل برای اطلاع رسانی درخواست پرداخت دستی به مدیریت مجله استفاده می‌گردد.";s:57:"emailTemplate.variable.manualPaymentPlugin.senderUsername";s:45:"نام کاربری پرداخت‌کننده";}}}

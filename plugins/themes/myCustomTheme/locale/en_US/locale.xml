@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<locale name="en_US" full_name="U.S. English">
+  <message key="plugins.themes.myCustomTheme.name">My Custom Theme</message>
+  <message key="plugins.themes.myCustomTheme.description">A starter theme for OJS 3.5 to be customized to your mockups.</message>
+</locale>
